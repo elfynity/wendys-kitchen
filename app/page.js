@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { Container } from "@/components/Container";
 import { NoShow } from "@/components/NoShow";
+import { MealOptions } from "@/components/MealOptions";
+import { Timetable } from "@/components/Boxes";
+import { Prices } from "@/components/Prices";
 
 
 export default function Home() {
@@ -18,28 +21,47 @@ export default function Home() {
    </Container> 
 
 
-    <Container id="how">
+    <Container id="how" customClass="tanBG">
       <h2>How it works</h2>
-      <p>Place your order before 6am, preferably the day before. </p>
+      <ol>
+        <li>Place your order the day before, before 3pm. </li>
+        <li>Pay and send pop to Wendy's <a href="https://wa.me/27767555354">whatsapp</a> or <a href="mailto:devgirl@disroot.org">email</a> or pay and clear. </li>
+        <li>Use your full name as your reference.</li> 
+      </ol>
     </Container>
 
     <Container id="meals">
-      <h2>Our meal options</h2>
-      <p>Chicken a la king, spaghetti Bolognaise, Butter Chicken Curry, Burgers, Potato Curry, Stiry Fry</p>
+      <h2>Our Meal Options</h2>
+      <MealOptions />      
     </Container>
 
-    <Container id="timetable">
-      <h2>Delivery Timetable</h2>
-      <p>5.30pm to 8pm, Mon & Thurs</p>
-      <p>Monday - Chicken a la King</p>
-      <p>Thursday - Spaghetti Bolognaise</p>
-      <p>Saturday - Potato Mild Curry</p>
+    <Container id="timetable" customClass="tanBG">
+      <h2>Delivery Timetable for Fresh Meals</h2>
+      <ul>
+        <li>Mon & Thurs</li>
+        <li>Limited to Westville, subject to change</li>
+        <li>Deliveries between 5.30pm to 7.30pm</li>
+        <li>Any of the meals can also be ordered frozen on any day if in stock.</li>
+        
+      </ul>
+
+      <hr />
+      
+      <p>Current meals for this week: </p>
+
+      <Timetable />
     </Container>
 
     <Container id="pricing">
       <h2>Prices</h2>
-      <p>R90 per meal</p>
-      <p>5 meals or more, R85 per meal</p>
+
+      <Prices />
+      
+    </Container>
+
+    <Container id="terms" customClass="tanBG">
+      <h2>Terms & Disclaimer</h2>
+      <p>All kinds of food is prepared in the kitchen and we cannot take responsibility if you are allergic to something.</p>
     </Container>
 
     <Container id="order">

@@ -27,7 +27,7 @@ export const Footer = () => {
       <footer>
           <p>&copy; Copyright Wendys Kitchen {currentYear} | Attribution to Freepik & Clipart Library </p>
 
-          <Link className="icons" href="https://wa.me/27767555354">
+          <a className="icons" href="https://wa.me/27767555354">
             <Image
               src="/icons/whatsapp-me.svg"
               alt="Whatsapp Wendy"
@@ -41,7 +41,7 @@ export const Footer = () => {
                 height:'60px'
               }}
             />
-          </Link>
+          </a>
       </footer>
     </Container>
 

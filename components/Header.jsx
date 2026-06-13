@@ -3,6 +3,36 @@ import Link from "next/link"
 import { Container } from "./Container"
 
 
+
+
+const HeaderLink = ({icon, src}) => {
+return(
+  <>
+     
+    <a href={src}>
+
+    <Image
+      className="icons"
+      src={icon}
+      alt="Call me"
+      width={50}
+      height={50}
+      unoptimized
+      sizes="100vw"
+      style={{
+        width:'auto', 
+        height:'25px'
+      }}
+    />
+
+  </a>
+    
+
+  </>
+)
+
+}
+
 export const Header = () => {
   return(
   <>
@@ -36,10 +66,17 @@ export const Header = () => {
         <div id="links">
           <HeaderLink 
             icon="/icons/phone.svg" 
+            src="+27767555354"
           />
 
           <HeaderLink 
             icon="/icons/instagram.svg" 
+            src="https://instagram.com/wendyskitchen"
+          />
+
+          <HeaderLink 
+            icon="/icons/whatsapp.svg" 
+            src="https://wa.me/27767555354"
           />
 
 
@@ -54,6 +91,7 @@ export const Header = () => {
         <a href="#meals">Meals</a>
         <a href="#timetable">Timetable</a>
         <a href="#pricing">Pricing</a>
+        <a href="#terms">Terms</a>
         <a href="#order">Order Now</a>
       </div>
     </Container>
@@ -65,30 +103,3 @@ export const Header = () => {
 
 
 
-
-const HeaderLink = ({icon}) => {
-return(
-  <>
-     
-    <a href="tel:+27767555354">
-
-    <Image
-      src={icon}
-      alt="Call me"
-      width={50}
-      height={50}
-      unoptimized
-      sizes="100vw"
-      style={{
-        width:'auto', 
-        height:'25px'
-      }}
-    />
-
-  </a>
-    
-
-  </>
-)
-
-}
