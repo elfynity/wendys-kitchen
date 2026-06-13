@@ -1,66 +1,56 @@
 import Image from "next/image";
-import styles from "./page.module.css";
+import { Container } from "@/components/Container";
+import { NoShow } from "@/components/NoShow";
+
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+   <>
+
+    <NoShow>
+      <h2>Fresh cooked meals delivered to your door in Wsetville Durban.</h2>
+    </NoShow>
+
+
+   <Container wrap="textWrapper center">
+    <h1>Freshly Prepared, Home-Cooked Meals Delivered to Your Door</h1>
+    <p>Home cooked meals, cooked on the day, fresh from my kitchen to your door. Large portions made in a mom's kitchen with wholesome ingredients</p>
+   </Container> 
+
+
+    <Container id="how">
+      <h2>How it works</h2>
+      <p>Place your order before 6am, preferably the day before. </p>
+    </Container>
+
+    <Container id="meals">
+      <h2>Our meal options</h2>
+      <p>Chicken a la king, spaghetti Bolognaise, Butter Chicken Curry, Burgers, Potato Curry, Stiry Fry</p>
+    </Container>
+
+    <Container id="timetable">
+      <h2>Delivery Timetable</h2>
+      <p>5.30pm to 8pm, Mon & Thurs</p>
+      <p>Monday - Chicken a la King</p>
+      <p>Thursday - Spaghetti Bolognaise</p>
+      <p>Saturday - Potato Mild Curry</p>
+    </Container>
+
+    <Container id="pricing">
+      <h2>Prices</h2>
+      <p>R90 per meal</p>
+      <p>5 meals or more, R85 per meal</p>
+    </Container>
+
+    <Container id="order">
+      <h2>Place your order</h2>
+      <p>Whatsapp Wendy to place your order now.</p>
+      <p>Place your order whatsapp button</p>
+    </Container>
+
+
+
+
+   </>
   );
 }
