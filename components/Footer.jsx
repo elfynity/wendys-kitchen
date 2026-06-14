@@ -9,6 +9,7 @@ export const Footer = () => {
     <>
 
     <Image
+      className="decal"
       src="/70s-decal.svg"
       alt="70s decal"
       width={281}
@@ -26,22 +27,6 @@ export const Footer = () => {
     <Container customClass="footerContainer">
       <footer>
           <p>&copy; Copyright Wendys Kitchen {currentYear} | Attribution to Freepik & Clipart Library </p>
-
-          <a className="icons" href="https://wa.me/27767555354">
-            <Image
-              src="/icons/whatsapp-me.svg"
-              alt="Whatsapp Wendy"
-              width={555}
-              height={130}
-              priority
-              unoptimized
-              sizes="100vw"
-              style={{
-                width:'auto', 
-                height:'60px'
-              }}
-            />
-          </a>
       </footer>
     </Container>
 

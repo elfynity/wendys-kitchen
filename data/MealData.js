@@ -61,6 +61,15 @@ export const mealData = [
   width:"200",
   height:"200",
   color:"pinkImg"
+ },
+ {
+  title:"Dessert of the Day",
+  description:"There will  be various options that will be announced at the start of the week.",
+  tags:"Dessert",
+  icon:"/icons/dessert.svg",
+  width:"200",
+  height:"200",
+  color:"pinkImg"
  }
  
 

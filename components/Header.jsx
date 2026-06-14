@@ -64,10 +64,6 @@ export const Header = () => {
         </Link>
 
         <div id="links">
-          <HeaderLink 
-            icon="/icons/phone.svg" 
-            src="+27767555354"
-          />
 
           <HeaderLink 
             icon="/icons/instagram.svg" 

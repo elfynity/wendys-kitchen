@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Container } from "@/components/Container";
 import { NoShow } from "@/components/NoShow";
 import { MealOptions } from "@/components/MealOptions";
-import { Timetable } from "@/components/Boxes";
+import { Timetable, Order } from "@/components/Boxes";
 import { Prices } from "@/components/Prices";
 
 
@@ -10,9 +10,9 @@ export default function Home() {
   return (
    <>
 
-    <NoShow>
-      <h2>Fresh cooked meals delivered to your door in Wsetville Durban.</h2>
-    </NoShow>
+  <NoShow>
+    <h3>Home food deliveries in Westville, Durban. Order your meals online and have home cooked suppers delivered to your door.</h3>
+  </NoShow>
 
 
    <Container wrap="textWrapper center">
@@ -48,7 +48,6 @@ export default function Home() {
       <hr />
       
       <p>Current meals for this week: </p>
-
       <Timetable />
     </Container>
 
@@ -66,8 +65,30 @@ export default function Home() {
 
     <Container id="order">
       <h2>Place your order</h2>
-      <p>Whatsapp Wendy to place your order now.</p>
-      <p>Place your order whatsapp button</p>
+
+      <Order />
+
+      <div className="break"></div>
+
+    <div className="center">
+      <a className="icons" href="https://wa.me/27767555354">
+        <Image
+          src="/icons/whatsapp-me.svg"
+          alt="Whatsapp Wendy"
+          width={555}
+          height={130}
+          priority
+          unoptimized
+          sizes="100vw"
+          style={{
+            width:'auto', 
+            height:'60px'
+          }}
+        />
+      </a>
+    </div>
+
+      
     </Container>
 
 
